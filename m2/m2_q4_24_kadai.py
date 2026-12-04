@@ -6,11 +6,9 @@ def func(a, b):
 
 x = func(4, 3)
 y = func(3, 4)
-z = [bool(x), bool(y)]
+a = func(-5, -6)
+z = [bool(x), bool(y), bool(a)]
 print(z)
 
-"""
-func(4, 3)は、4の3乗が64以下なので1を返す
-func(3, 4)は、3の4乗が64より大きいので0を返す
-z = [bool(1), bool(0)]なので、[True, False]が出力される
-"""
+# bool()は値の真偽をTrueまたはFalseに変換する関数。
+# 0や空の値はFalse、それ以外の値はTrueになる。
